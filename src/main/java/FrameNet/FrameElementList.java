@@ -78,7 +78,7 @@ public class FrameElementList {
      */
     public boolean containsPredicate(){
         for (FrameElement frameElement : frameElements) {
-            if (frameElement.getFrameElementType().equals("PREDICATE")){
+            if (frameElement.getFrameElementType() != null && frameElement.getFrameElementType().equals("PREDICATE")){
                 return true;
             }
         }
@@ -92,7 +92,7 @@ public class FrameElementList {
      */
     public boolean containsPredicateWithId(String predicateId){
         for (FrameElement frameElement : frameElements) {
-            if (frameElement.getFrameElementType().equals("PREDICATE") && frameElement.getId().equals(predicateId)){
+            if (frameElement.getFrameElementType() != null && frameElement.getFrameElementType().equals("PREDICATE") && frameElement.getId() != null && frameElement.getId().equals(predicateId)){
                 return true;
             }
         }
@@ -107,7 +107,7 @@ public class FrameElementList {
      */
     public FrameElement getFrameElementWithId(String predicateId){
         for (FrameElement frameElement : frameElements) {
-            if (frameElement.getId().equals(predicateId)){
+            if (frameElement.getId() != null && frameElement.getId().equals(predicateId)){
                 return frameElement;
             }
         }
@@ -122,7 +122,7 @@ public class FrameElementList {
      */
     public FrameElement getNonPredicateFrameElementWithId(String predicateId){
         for (FrameElement frameElement : frameElements) {
-            if (!frameElement.getFrameElementType().equals("PREDICATE") && frameElement.getId().equals(predicateId)){
+            if (frameElement.getFrameElementType() != null && !frameElement.getFrameElementType().equals("PREDICATE") && frameElement.getId() != null && frameElement.getId().equals(predicateId)){
                 return frameElement;
             }
         }
