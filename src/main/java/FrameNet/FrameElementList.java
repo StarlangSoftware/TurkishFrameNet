@@ -100,6 +100,36 @@ public class FrameElementList {
     }
 
     /**
+     * Returns the first frame element whose id matches the given predicate id.
+     *
+     * @param predicateId id of the predicate to search for
+     * @return the matching frame element, or null if no frame element has the given id
+     */
+    public FrameElement getFrameElementWithId(String predicateId){
+        for (FrameElement frameElement : frameElements) {
+            if (frameElement.getId().equals(predicateId)){
+                return frameElement;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Returns the first non-predicate frame element whose id matches the given predicate id.
+     *
+     * @param predicateId id of the frame element to search for
+     * @return the matching non-predicate frame element, or null if no matching non-predicate frame element exists
+     */
+    public FrameElement getNonPredicateFrameElementWithId(String predicateId){
+        for (FrameElement frameElement : frameElements) {
+            if (!frameElement.getFrameElementType().equals("PREDICATE") && frameElement.getId().equals(predicateId)){
+                return frameElement;
+            }
+        }
+        return null;
+    }
+
+    /**
      * Returns the frame elements as an array list of strings.
      * @return Frame elements as an array list of strings.
      */
