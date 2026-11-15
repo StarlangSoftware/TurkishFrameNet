@@ -61,7 +61,7 @@ public class FrameElementList {
     }
 
     /**
-     * Removes the predicate with the given predicate id.
+     * Removes the predicate.
      */
     public void removePredicate(){
         for (FrameElement frameElement : frameElements) {

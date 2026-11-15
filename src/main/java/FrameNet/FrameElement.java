@@ -7,11 +7,11 @@ public class FrameElement {
     private String id;
 
     /**
-     * A constructor of {@link FrameElement} class which takes frameElement string which is in the form of frameElementType$id
-     * and parses this string into frameElementType and id. If the frameElement string does not contain '$' then the
-     * constructor return a NONE type frameElement.
+     * A constructor of {@link FrameElement} class which takes frameElement string which is in the form of
+     * frameElementType$frame$id and parses this string into frameElementType and id. If the frameElement string does
+     * not contain '$' then the constructor return a NONE type frameElement.
      *
-     * @param frameElement  Argument string containing the argumentType and id
+     * @param frameElement  Frame element string containing the frameElementType, frame and id
      */
     public FrameElement(String frameElement){
         if (frameElement.contains("$")){

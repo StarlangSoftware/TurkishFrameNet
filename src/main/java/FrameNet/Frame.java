@@ -9,7 +9,7 @@ public class Frame {
     private final ArrayList<String> frameElements;
 
     /**
-     * Constructor of {@link Frame} class which takes inputStream as input and reads the frame
+     * Constructor of {@link Frame} class which takes frame name as input
      *
      * @param name  Name of the frame
      */
