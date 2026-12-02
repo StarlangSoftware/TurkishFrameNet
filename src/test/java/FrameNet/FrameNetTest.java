@@ -8,7 +8,7 @@ import static org.junit.Assert.assertEquals;
 
 public class FrameNetTest {
     FrameNet frameNet = new FrameNet();
-    
+
     @Test
     public void testFrameSize() {
         assertEquals(809, frameNet.size());

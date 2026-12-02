@@ -7,6 +7,7 @@ public class Frame {
     private final String name;
     private final ArrayList<String> lexicalUnits;
     private final ArrayList<String> frameElements;
+    private final ArrayList<String> frameElementDefinitions;
 
     /**
      * Constructor of {@link Frame} class which takes frame name as input
@@ -17,6 +18,7 @@ public class Frame {
         this.name = name;
         lexicalUnits = new ArrayList<>();
         frameElements = new ArrayList<>();
+        frameElementDefinitions = new ArrayList<>();
     }
 
     /**
@@ -30,9 +32,11 @@ public class Frame {
     /**
      * Adds a new frame element to the current frame
      * @param frameElement Frame element to be added
+     * @param frameElementDefinition Definition of the frame element to be added
      */
-    public void addFrameElement(String frameElement){
+    public void addFrameElement(String frameElement, String frameElementDefinition){
         frameElements.add(frameElement);
+        frameElementDefinitions.add(frameElementDefinition);
     }
 
     /**
@@ -60,6 +64,15 @@ public class Frame {
      */
     public String getFrameElement(int index){
         return frameElements.get(index);
+    }
+
+    /**
+     * Accessor for a given index in the frameElementDefinitions array.
+     * @param index Index of the frame element definition
+     * @return The frame element definition at position index in the frameElementDefinitions array
+     */
+    public String getFrameElementDefinition(int index){
+        return frameElementDefinitions.get(index);
     }
 
     /**
